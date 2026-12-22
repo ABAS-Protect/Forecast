@@ -7,7 +7,6 @@
 namespace ABAS.ABAS_Forecast;
 
 using Microsoft.Inventory.Item;
-using Microsoft.Inventory.Ledger;
 
 page 50115 "Item Sales Forecast"
 {
